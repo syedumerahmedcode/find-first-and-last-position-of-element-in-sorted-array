@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class App {
     public static void main(String[] args) throws Exception {
         /**
@@ -27,5 +29,12 @@ public class App {
          * 
          */
         System.out.println("Hello, World!");
+        int[] nums = { 5, 7, 7, 8, 8, 10 };
+        int target = 8;
+        Solution solution = new Solution();
+        int[] result = solution.searchRange(nums, target);
+        System.out.println("The given input array is: " + Arrays.toString(nums)
+                + " and the first occurance and last occurance of target: " + target + " is: "
+                + Arrays.toString(result));
     }
 }
